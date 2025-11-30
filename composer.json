@@ -1,0 +1,17 @@
+{
+    "name": "azharazziz/allowed-days",
+    "description": "Package to make validation for specific days, like only for sunday-friday, or etc.",
+    "autoload": {
+        "psr-4": {
+            "Azharazziz\\AllowedDays\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "azharazziz",
+            "email": "azharazziz13@gmail.com"
+        }
+    ],
+    "minimum-stability": "dev",
+    "require": {}
+}
